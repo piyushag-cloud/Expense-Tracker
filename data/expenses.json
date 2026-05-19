@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "userId": 1,
+    "title": "salary",
+    "amount": 100000,
+    "category": "Salary",
+    "date": "2026-05-19",
+    "type": "income"
+  }
+]
